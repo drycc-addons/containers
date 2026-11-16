@@ -3,7 +3,7 @@ FROM registry.drycc.cc/drycc/base:${CODENAME}
 
 ENV GOSU_VERSION="1.17" \
   ERLANG_VERSION="27.2.4" \
-  RABBITMQ_VERSION="4.0.6"
+  RABBITMQ_VERSION="4.0.9"
 
 COPY prebuildfs /
 
