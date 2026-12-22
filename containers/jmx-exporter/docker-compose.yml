@@ -1,6 +1,6 @@
 version: '2'
 services:
   jmx-exporter:
-    image: registry.drycc.cc/drycc-addons/jmx-exporter:1
+    image: registry.mxcdp.com/drycc-addons/jmx-exporter:1
     ports:
       - 5556:5556

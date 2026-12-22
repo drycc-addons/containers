@@ -1,13 +1,13 @@
 services:
   vminsert:
-    image: registry.drycc.cc/drycc-addons/victoriametrics:1
+    image: registry.mxcdp.com/drycc-addons/victoriametrics:1
     command:
     - vminsert
     - --httpListenAddr=:8480
     - --storageNode=vmstorage:8400
 
   vmselect:
-    image: registry.drycc.cc/drycc-addons/victoriametrics:1
+    image: registry.mxcdp.com/drycc-addons/victoriametrics:1
     command:
     - vmselect
     - --httpListenAddr=:8481
@@ -15,7 +15,7 @@ services:
     - --storageNode=vmstorage:8401
 
   vmstorage:
-    image: registry.drycc.cc/drycc-addons/victoriametrics:1
+    image: registry.mxcdp.com/drycc-addons/victoriametrics:1
     command:
     - vmstorage
     - --httpListenAddr=:8482

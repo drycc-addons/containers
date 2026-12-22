@@ -9,16 +9,16 @@ Trademarks: This software listing is packaged by Drycc. The respective trademark
 
 ## Get this image
 
-The recommended way to get the drycc-addons etcd Docker Image is to pull the prebuilt image from the [Drycc Registry](https://registry.drycc.cc).
+The recommended way to get the drycc-addons etcd Docker Image is to pull the prebuilt image from the [Drycc Registry](https://registry.mxcdp.com).
 
 ```console
-docker pull registry.drycc.cc/drycc-addons/etcd:canary
+docker pull registry.mxcdp.com/drycc-addons/etcd:canary
 ```
 
 To use a specific version, you can pull a versioned tag.
 
 ```console
-docker pull registry.drycc.cc/drycc-addons/etcd:[TAG]
+docker pull registry.mxcdp.com/drycc-addons/etcd:[TAG]
 ```
 
 If you wish, you can also build the image yourself by cloning the repository, changing to the directory containing the Dockerfile and executing the `docker build` command. Remember to replace the `APP`, `VERSION` and `OPERATING-SYSTEM` path placeholders in the example command below with the correct values.
@@ -26,7 +26,7 @@ If you wish, you can also build the image yourself by cloning the repository, ch
 ```console
 git clone https://github.com/drycc-addons/containers
 cd containers/APP/VERSION/OPERATING-SYSTEM
-docker build -t registry.drycc.cc/drycc-addons
+docker build -t registry.mxcdp.com/drycc-addons
 ```
 
 ## Configuration

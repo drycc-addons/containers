@@ -12,7 +12,7 @@ Trademarks: This software listing is packaged by Bitnami. The respective tradema
 ## TL;DR
 
 ```console
-docker run -it --name opensearch-dashboards registry.drycc.cc/drycc-addons/opensearch-dashboards
+docker run -it --name opensearch-dashboards registry.mxcdp.com/drycc-addons/opensearch-dashboards
 ```
 
 ### Docker Compose
@@ -27,13 +27,13 @@ docker-compose up -d
 The recommended way to get the Drycc OpenSearch Dashboards Docker Image is to pull the prebuilt image from the [Container Registry](https://quay.io/repository/drycc-addons).
 
 ```console
-docker pull registry.drycc.cc/drycc-addons/opensearch-dashboards:latest
+docker pull registry.mxcdp.com/drycc-addons/opensearch-dashboards:latest
 ```
 
 To use a specific version, you can pull a versioned tag. You can view the [list of available versions](https://quay.io/repository/drycc-addons/opensearch?tab=tags) in the Container Image Registry.
 
 ```console
-docker pull registry.drycc.cc/drycc-addons/opensearch-dashboards:[TAG]
+docker pull registry.mxcdp.com/drycc-addons/opensearch-dashboards:[TAG]
 ```
 
 If you wish, you can also build the image yourself by cloning the repository, changing to the directory containing the Dockerfile and executing the `docker build` command. Remember to replace the `APP`, `VERSION` and `OPERATING-SYSTEM` path placeholders in the example command below with the correct values.
@@ -53,10 +53,10 @@ Bitnami provides up-to-date versions of OpenSearch Dashboards, including securit
 #### Step 1: Get the updated image
 
 ```console
-docker pull registry.drycc.cc/drycc-addons/opensearch-dashboards:latest
+docker pull registry.mxcdp.com/drycc-addons/opensearch-dashboards:latest
 ```
 
-or if you're using Docker Compose, update the value of the image property to `registry.drycc.cc/drycc-addons/opensearch-dashboards:latest`.
+or if you're using Docker Compose, update the value of the image property to `registry.mxcdp.com/drycc-addons/opensearch-dashboards:latest`.
 
 #### Step 2: Remove the currently running container
 
@@ -75,7 +75,7 @@ docker-compose rm -v opensearch-dashboards
 Re-create your container from the new image.
 
 ```console
-docker run --name opensearch-dashboards registry.drycc.cc/drycc-addons/opensearch-dashboards:latest
+docker run --name opensearch-dashboards registry.mxcdp.com/drycc-addons/opensearch-dashboards:latest
 ```
 
 or using Docker Compose:
@@ -145,7 +145,7 @@ docker-compose up opensearch-dashboards
 To run commands inside this container you can use `docker run`, for example to execute `opensearch-dashboards --help` you can follow the example below:
 
 ```console
-docker run --rm --name opensearch-dashboards registry.drycc.cc/drycc-addons/opensearch-dashboards:latest --help
+docker run --rm --name opensearch-dashboards registry.mxcdp.com/drycc-addons/opensearch-dashboards:latest --help
 ```
 
 Check the [official OpenSearch Dashboards documentation](https://opensearch.org/docs/) for more information about how to use OpenSearch Dashboards.

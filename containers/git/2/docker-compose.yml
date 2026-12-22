@@ -4,4 +4,4 @@
 version: '2'
 services:
   git:
-    image: registry.drycc.cc/drycc-addons/git:2
+    image: registry.mxcdp.com/drycc-addons/git:2

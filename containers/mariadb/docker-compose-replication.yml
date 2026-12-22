@@ -2,7 +2,7 @@ version: '2.1'
 
 services:
   mariadb-master:
-    image: registry.drycc.cc/drycc-addons/mariadb:11.0
+    image: registry.mxcdp.com/drycc-addons/mariadb:11.0
     ports:
       - '3306'
     volumes:
@@ -25,7 +25,7 @@ services:
       retries: 6
 
   mariadb-slave:
-    image: registry.drycc.cc/drycc-addons/mariadb:11.0
+    image: registry.mxcdp.com/drycc-addons/mariadb:11.0
     ports:
       - '3306'
     depends_on:

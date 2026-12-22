@@ -1,7 +1,7 @@
 version: '2'
 services:
   mysqld-exporter:
-    image: registry.drycc.cc/drycc-addons/mysqld-exporter:19
+    image: registry.mxcdp.com/drycc-addons/mysqld-exporter:19
     ports:
       - 9104:9104
     environment:

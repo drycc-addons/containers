@@ -5,7 +5,7 @@ version: '2.1'
 
 services:
   mysql:
-    image: registry.drycc.cc/drycc-addons/mysql:8.0
+    image: registry.mxcdp.com/drycc-addons/mysql:8.0
     ports:
       - '3306:3306'
     volumes:

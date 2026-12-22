@@ -36,7 +36,7 @@ Non-root container images add an extra layer of security and are generally recom
 The recommended way to get the Bitnami Apache Spark Docker Image is to pull the prebuilt image from the [Docker Hub Registry](https://hub.docker.com/r/bitnami/drycc).
 
 ```console
-docker pull registry.drycc.cc/drycc-addons/spark:latest
+docker pull registry.mxcdp.com/drycc-addons/spark:latest
 ```
 
 To use a specific version, you can pull a versioned tag. You can view the(https://quay.io/repository/drycc-addons/zookeeper?tab=tags) in the Container Image Registry.
@@ -44,7 +44,7 @@ To use a specific version, you can pull a versioned tag. You can view the(https:
 in the Docker Hub Registry.
 
 ```console
-docker pull registry.drycc.cc/drycc-addons/spark:[TAG]
+docker pull registry.mxcdp.com/drycc-addons/spark:[TAG]
 ```
 
 If you wish, you can also build the image yourself by cloning the repository, changing to the directory containing the Dockerfile and executing the `docker build` command. Remember to replace the `APP`, `VERSION` and `OPERATING-SYSTEM` path placeholders in the example command below with the correct values.
@@ -77,7 +77,7 @@ spark:
 docker run -d --name spark \
   --network=spark_network \
   -e SPARK_MODE=master \
-  registry.drycc.cc/drycc-addons/spark
+  registry.mxcdp.com/drycc-addons/spark
 ```
 
 Available variables:
@@ -161,7 +161,7 @@ volumes:
 #### Using the command line
 
 ```console
-docker run --name spark -v /path/to/spark-defaults.conf:/opt/drycc/spark/conf/spark-defaults.conf registry.drycc.cc/drycc-addons/spark:latest
+docker run --name spark -v /path/to/spark-defaults.conf:/opt/drycc/spark/conf/spark-defaults.conf registry.mxcdp.com/drycc-addons/spark:latest
 ```
 
 After that, your changes will be taken into account in the server's behaviour.
@@ -171,7 +171,7 @@ After that, your changes will be taken into account in the server's behaviour.
 By default, this container bundles a generic set of jar files but the default image can be extended to add as many jars as needed for your specific use case. For instance, the following Dockerfile adds [`aws-java-sdk-bundle-1.11.704.jar`](https://mvnrepository.com/artifact/com.amazonaws/aws-java-sdk-bundle/1.11.704):
 
 ```Dockerfile
-FROM registry.drycc.cc/drycc-addons/spark
+FROM registry.mxcdp.com/drycc-addons/spark
 USER 1001
 RUN curl https://repo1.maven.org/maven2/com/amazonaws/aws-java-sdk-bundle/1.11.704/aws-java-sdk-bundle-1.11.704.jar --output /opt/drycc/spark/jars/aws-java-sdk-bundle-1.11.704.jar
 ```
@@ -183,7 +183,7 @@ In a similar way that in the previous section, you may want to use a different v
 Go to <https://spark.apache.org/downloads.html> and copy the download url bundling the Hadoop version you want and matching the Apache Spark version of the container. Extend the Bitnami container image as below:
 
 ```Dockerfile
-FROM FROM registry.drycc.cc/drycc-addons/spark:3.0.0
+FROM FROM registry.mxcdp.com/drycc-addons/spark:3.0.0
 
 USER 1001
 RUN rm -r /opt/drycc/spark/jars && \
@@ -254,7 +254,7 @@ docker run --rm -v /path/to/spark-backups:/backups --volumes-from `docker-compos
 Restoring a backup is as simple as mounting the backup as volumes in the container.
 
 ```console
-docker run -v /path/to/spark-backups/latest:/drycc/drycc registry.drycc.cc/drycc-addons/spark:latest
+docker run -v /path/to/spark-backups/latest:/drycc/drycc registry.mxcdp.com/drycc-addons/spark:latest
 ```
 
 or by modifying the [`docker-compose.yml`](https://github.com/drycc-addons/containers/blob/main/containers/spark/docker-compose.yml) file present in this repository:
@@ -275,11 +275,11 @@ Bitnami provides up-to-date versions of spark, including security patches, soon 
 #### Step 1: Get the updated image
 
 ```console
-docker pull registry.drycc.cc/drycc-addons/spark:latest
+docker pull registry.mxcdp.com/drycc-addons/spark:latest
 ```
 
 or if you're using Docker Compose, update the value of the image property to
-`registry.drycc.cc/drycc-addons/spark:latest`.
+`registry.mxcdp.com/drycc-addons/spark:latest`.
 
 #### Step 2: Stop and backup the currently running container
 
@@ -304,7 +304,7 @@ docker-compose rm -v spark
 Re-create your container from the new image, [restoring your backup](#restoring-a-backup) if necessary.
 
 ```console
-docker run --name spark registry.drycc.cc/drycc-addons/spark:latest
+docker run --name spark registry.mxcdp.com/drycc-addons/spark:latest
 ```
 
 or using Docker Compose:

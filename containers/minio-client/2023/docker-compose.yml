@@ -2,4 +2,4 @@ version: '2'
 
 services:
   minio-client:
-    image: registry.drycc.cc/drycc-addons/minio-client:2023
+    image: registry.mxcdp.com/drycc-addons/minio-client:2023

@@ -30,10 +30,10 @@ docker-compose up -d
 
 ## Get this image
 
-The recommended way to get the Drycc VictoriaMetrics Docker Image is to pull the prebuilt image from the [Container Registry](https://registry.drycc.cc).
+The recommended way to get the Drycc VictoriaMetrics Docker Image is to pull the prebuilt image from the [Container Registry](https://registry.mxcdp.com).
 
 ```console
-docker pull registry.drycc.cc/drycc-addons/VictoriaMetrics:[TAG]
+docker pull registry.mxcdp.com/drycc-addons/VictoriaMetrics:[TAG]
 ```
 
 If you wish, you can also build the image yourself by cloning the repository, changing to the directory containing the Dockerfile and executing the `docker build` command. Remember to replace the `APP`, `VERSION` and `OPERATING-SYSTEM` path placeholders in the example command below with the correct values.

@@ -2,7 +2,7 @@ version: "2"
 
 services:
   kafka:
-    image: registry.drycc.cc/drycc-addons/kafka:3.6
+    image: registry.mxcdp.com/drycc-addons/kafka:3.6
     ports:
       - "9092:9092"
     volumes:

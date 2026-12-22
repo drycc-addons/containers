@@ -13,15 +13,15 @@ Trademarks: This software listing is packaged by Bitnami. The respective tradema
 ## TL;DR
 
 ```console
-docker run --name flink registry.drycc.cc/drycc-addons/flink:latest
+docker run --name flink registry.mxcdp.com/drycc-addons/flink:latest
 ```
 
 ## Get this image
 
-The recommended way to get the Bitnami flink Docker Image is to pull the prebuilt image from the [Docker Hub Registry](https://hub.docker.com/r/registry.drycc.cc/drycc-addons/flink).
+The recommended way to get the Bitnami flink Docker Image is to pull the prebuilt image from the [Docker Hub Registry](https://hub.docker.com/r/registry.mxcdp.com/drycc-addons/flink).
 
 ```console
-docker pull registry.drycc.cc/drycc-addons/flink:latest
+docker pull registry.mxcdp.com/drycc-addons/flink:latest
 ```
 
 To use a specific version, you can pull a versioned tag. You can view the(https://quay.io/repository/drycc-addons/flink?tab=tags) in the Container Image Registry.
@@ -29,7 +29,7 @@ To use a specific version, you can pull a versioned tag. You can view the(https:
 in the Docker Hub Registry.
 
 ```console
-docker pull registry.drycc.cc/drycc-addons/flink:[TAG]
+docker pull registry.mxcdp.com/drycc-addons/flink:[TAG]
 ```
 
 If you wish, you can also build the image yourself by cloning the repository, changing to the directory containing the Dockerfile and executing the `docker build` command. Remember to replace the `APP`, `VERSION` and `OPERATING-SYSTEM` path placeholders in the example command below with the correct values.
@@ -84,7 +84,7 @@ To run commands inside this container you can use `docker run`. The default endp
 Also, you can use the `help` Flink Mode in order to obtain an updated list of modes to run of different components instances
 
 ```console
-docker run --rm -e FLINK_MODE=help --name flink registry.drycc.cc/drycc-addons/flink:latest
+docker run --rm -e FLINK_MODE=help --name flink registry.mxcdp.com/drycc-addons/flink:latest
 ```
 
 ```console
