@@ -1,5 +1,5 @@
 ARG CODENAME
-FROM registry.drycc.cc/drycc/base:${CODENAME}
+FROM registry.drycc.dev/drycc/base:${CODENAME}
 
 ENV GOSU_VERSION="1.16" \
     MC_VERSION="2023.07.18.21.05.38"

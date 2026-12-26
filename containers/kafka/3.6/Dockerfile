@@ -1,5 +1,5 @@
 ARG CODENAME
-FROM registry.drycc.cc/drycc/base:${CODENAME}
+FROM registry.drycc.dev/drycc/base:${CODENAME}
 
 ENV JAVA_VERSION="17.0.10" \
   WAIT_FOR_PORT_VERSION="1.0.7" \

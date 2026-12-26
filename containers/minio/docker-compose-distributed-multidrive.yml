@@ -2,7 +2,7 @@ version: '2'
 
 services:
   prepare-data:
-    image: 'registry.drycc.cc/drycc/base:bookworm'
+    image: 'registry.drycc.dev/drycc/base:bookworm'
     command:
       - /bin/bash
       - -ec

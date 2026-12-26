@@ -1,5 +1,5 @@
 ARG CODENAME
-FROM registry.drycc.cc/drycc/base:${CODENAME}
+FROM registry.drycc.dev/drycc/base:${CODENAME}
 
 ENV DRYCC_APP_NAME= \
     PATH="/opt/drycc/grafana/bin:$PATH" \

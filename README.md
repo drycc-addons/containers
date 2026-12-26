@@ -1,4 +1,4 @@
-[![Build Status](https://woodpecker.drycc.cc/api/badges/drycc-addons/containers/status.svg)](https://woodpecker.drycc.cc/drycc-addons/containers)
+[![Build Status](https://woodpecker.drycc.dev/api/badges/drycc-addons/containers/status.svg)](https://woodpecker.drycc.dev/drycc-addons/containers)
 
 # The Drycc Addons Containers Library
 
