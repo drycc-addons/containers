@@ -1,5 +1,5 @@
 ARG CODENAME
-FROM registry.drycc.cc/drycc/base:${CODENAME}
+FROM registry.drycc.dev/drycc/base:${CODENAME}
 
 ENV ALERTMANAGER_VERSION="0.26.0" \
     PATH="/opt/drycc/alertmanager/bin:$PATH"

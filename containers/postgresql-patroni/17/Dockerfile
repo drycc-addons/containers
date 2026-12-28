@@ -1,5 +1,5 @@
 ARG CODENAME
-FROM registry.drycc.cc/drycc/base:${CODENAME}
+FROM registry.drycc.dev/drycc/base:${CODENAME}
 
 ENV PG_MAJOR=17 \
     PG_MINOR=6 \

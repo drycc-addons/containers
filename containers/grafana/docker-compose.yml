@@ -5,7 +5,7 @@ version: '2'
 
 services:
   grafana:
-    image: registry.drycc.cc/drycc/grafana:10
+    image: registry.drycc.dev/drycc/grafana:10
     ports:
       - '3000:3000'
     environment:

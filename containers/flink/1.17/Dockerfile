@@ -2,7 +2,7 @@
 # SPDX-License-Identifier: APACHE-2.0
 
 ARG CODENAME
-FROM registry.drycc.cc/drycc/base:${CODENAME}
+FROM registry.drycc.dev/drycc/base:${CODENAME}
 
 ENV FLINK_VERSION="1.17.2" \
   JAVA_VERSION="11.0.22"

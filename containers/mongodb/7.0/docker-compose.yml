@@ -7,7 +7,7 @@ services:
   mongodb:
     container_name: mongodb
     restart: unless-stopped
-    image: registry.drycc.cc/drycc-addons/mongodb:7.0
+    image: registry.mxcdp.com/drycc-addons/mongodb:7.0
     environment:
       - MONGODB_ROOT_PASSWORD=YourSecurePassword123!
     ports:

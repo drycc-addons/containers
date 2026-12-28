@@ -1,6 +1,6 @@
 version: '2'
 services:
   config-reloader:
-    image: registry.drycc.cc/drycc-addons/config-reloader:0
+    image: registry.mxcdp.com/drycc-addons/config-reloader:0
     ports:
       - 8080:8080

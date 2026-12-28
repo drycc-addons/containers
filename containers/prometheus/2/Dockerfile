@@ -1,5 +1,5 @@
 ARG CODENAME
-FROM registry.drycc.cc/drycc/base:${CODENAME}
+FROM registry.drycc.dev/drycc/base:${CODENAME}
 
 ENV PATH="/opt/drycc/prometheus/bin:$PATH" \
     PROMETHEUS_VERSION="2.47.0"

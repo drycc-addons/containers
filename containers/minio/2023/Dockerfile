@@ -1,5 +1,5 @@
 ARG CODENAME
-FROM registry.drycc.cc/drycc/base:${CODENAME}
+FROM registry.drycc.dev/drycc/base:${CODENAME}
 
 ENV GOSU_VERSION="1.16" \
   WATI_FOR_PORT_VERSION="1.0.6" \

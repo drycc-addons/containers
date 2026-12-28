@@ -2,7 +2,7 @@ version: '2'
 
 services:
   minio:
-    image: registry.drycc.cc/drycc-addons/minio:2023
+    image: registry.mxcdp.com/drycc-addons/minio:2023
     ports:
       - '9000:9000'
       - '9001:9001'

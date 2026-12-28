@@ -12,7 +12,7 @@ Trademarks: This software listing is packaged by Drycc. The respective trademark
 ## TL;DR
 
 ```console
-docker run --name git registry.drycc.cc/drycc-addons/git:latest
+docker run --name git registry.mxcdp.com/drycc-addons/git:latest
 ```
 
 ## Get this image
@@ -21,13 +21,13 @@ The recommended way to get the Git Docker Image is to pull the prebuilt image fr
 
 
 ```console
-docker pull registry.drycc.cc/drycc-addons/git:latest
+docker pull registry.mxcdp.com/drycc-addons/git:latest
 ```
 
 To use a specific version, you can pull a versioned tag. You can view the [list of available versions](https://quay.io/repository/drycc-addons/git?tab=tags) in the Container image Registry.
 
 ```console
-docker pull registry.drycc.cc/drycc-addons/git:[TAG]
+docker pull registry.mxcdp.com/drycc-addons/git:[TAG]
 ```
 
 If you wish, you can also build the image yourself.
@@ -43,7 +43,7 @@ $ docker build --build-arg="CODENAME=bookworm" -t quay.io/drycc-addons/git 'http
 To run commands inside this container you can use `docker run`, for example to execute `git version` you can follow below example
 
 ```console
-docker run --name git registry.drycc.cc/drycc-addons:latest git --version
+docker run --name git registry.mxcdp.com/drycc-addons:latest git --version
 ```
 
 ## Contributing

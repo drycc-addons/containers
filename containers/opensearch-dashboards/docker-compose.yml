@@ -1,11 +1,11 @@
 version: "2"
 services:
   opensearch:
-    image: registry.drycc.cc/drycc-addons/opensearch:3.0
+    image: registry.mxcdp.com/drycc-addons/opensearch:3.0
     volumes:
       - "opensearch_data:/drycc/opensearch"
   opensearch-dashboards:
-    image: registry.drycc.cc/drycc-addons/opensearch-dashboards:3.0
+    image: registry.mxcdp.com/drycc-addons/opensearch-dashboards:3.0
     ports:
       - "5601:5601"
     volumes:

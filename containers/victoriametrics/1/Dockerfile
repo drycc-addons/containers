@@ -1,5 +1,5 @@
 ARG CODENAME
-FROM registry.drycc.cc/drycc/base:${CODENAME}
+FROM registry.drycc.dev/drycc/base:${CODENAME}
 
 ENV PATH="/opt/drycc/victoriametrics/bin:$PATH" \
     VICTORIAMETRICS_VERSION="1.116.0"

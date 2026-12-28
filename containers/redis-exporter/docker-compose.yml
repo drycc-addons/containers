@@ -2,4 +2,4 @@ version: '2'
 
 services:
   redis-exporter:
-    image: registry.drycc.cc/drycc-addons/redis-exporter:1
+    image: registry.mxcdp.com/drycc-addons/redis-exporter:1

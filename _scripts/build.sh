@@ -1,5 +1,5 @@
 BASE_DIR=$(pwd)
-DRYCC_REGISTRY=${DRYCC_REGISTRY:-registry.drycc.cc}
+DRYCC_REGISTRY=${DRYCC_REGISTRY:-registry.mxcdp.com}
 IMAGE_PREFIX=${IMAGE_PREFIX:-drycc-addons}
 CONTAINERS=($(git diff HEAD~1 --name-only | grep -E "containers/[a-z\-]{1,}/[0-9\.]{1,}" | awk -F '/' '{print $2"/"$3}' |sort -u))
 
@@ -30,6 +30,7 @@ manifest() {
             cp -rf .woodpecker/manifest.tmpl .woodpecker/manifest
             sed -i "s/{{project}}/${project}/g" .woodpecker/manifest
             sed -i "s/{{version}}/${version}/g" .woodpecker/manifest
+            sed -i "s#registry.mxcdp.com#${DRYCC_REGISTRY}#g" .woodpecker/manifest
             podman run --rm \
             -e PLUGIN_SPEC=.woodpecker/manifest \
             -e PLUGIN_USERNAME=$CONTAINER_USERNAME \

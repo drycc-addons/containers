@@ -5,7 +5,7 @@ version: '2'
 
 services:
   postgresql:
-    image: registry.drycc.cc/drycc-addons/postgresql:15
+    image: registry.mxcdp.com/drycc-addons/postgresql:15
     volumes:
       - 'postgresql_data:/drycc/postgresql'
     environment:
@@ -15,14 +15,14 @@ services:
       # ALLOW_EMPTY_PASSWORD is recommended only for development.
       - ALLOW_EMPTY_PASSWORD=yes
   redis:
-    image: registry.drycc.cc/drycc-addons/redis:7.0
+    image: registry.mxcdp.com/drycc-addons/redis:7.0
     volumes:
       - 'redis_data:/drycc'
     environment:
       # ALLOW_EMPTY_PASSWORD is recommended only for development.
       - ALLOW_EMPTY_PASSWORD=yes
   airflow-scheduler:
-    image: registry.drycc.cc/drycc-addons/airflow:3
+    image: registry.mxcdp.com/drycc-addons/airflow:3
     environment:
       - AIRFLOW_COMPONENT_TYPE=scheduler
       - AIRFLOW_DATABASE_NAME=drycc_airflow
@@ -31,7 +31,7 @@ services:
       - AIRFLOW_EXECUTOR=CeleryExecutor
       - AIRFLOW_APISERVER_HOST=airflow
   airflow-triggerer:
-    image: registry.drycc.cc/drycc-addons/airflow:3
+    image: registry.mxcdp.com/drycc-addons/airflow:3
     environment:
       - AIRFLOW_COMPONENT_TYPE=triggerer
       - AIRFLOW_DATABASE_NAME=drycc_airflow
@@ -40,7 +40,7 @@ services:
       - AIRFLOW_EXECUTOR=CeleryExecutor
       - AIRFLOW_APISERVER_HOST=airflow
   airflow-dag-processor:
-    image: registry.drycc.cc/drycc-addons/airflow:3
+    image: registry.mxcdp.com/drycc-addons/airflow:3
     environment:
       - AIRFLOW_COMPONENT_TYPE=dag-processor
       - AIRFLOW_DATABASE_NAME=drycc_airflow
@@ -49,7 +49,7 @@ services:
       - AIRFLOW_EXECUTOR=CeleryExecutor
       - AIRFLOW_APISERVER_HOST=airflow
   airflow-worker:
-    image: registry.drycc.cc/drycc-addons/airflow:3
+    image: registry.mxcdp.com/drycc-addons/airflow:3
     environment:
       - AIRFLOW_COMPONENT_TYPE=worker
       - AIRFLOW_DATABASE_NAME=drycc_airflow
@@ -58,7 +58,7 @@ services:
       - AIRFLOW_EXECUTOR=CeleryExecutor
       - AIRFLOW_APISERVER_HOST=airflow
   airflow:
-    image: registry.drycc.cc/drycc-addons/airflow:3
+    image: registry.mxcdp.com/drycc-addons/airflow:3
     environment:
       - AIRFLOW_DATABASE_NAME=drycc_airflow
       - AIRFLOW_DATABASE_USERNAME=bn_airflow

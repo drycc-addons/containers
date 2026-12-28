@@ -12,7 +12,7 @@ Trademarks: This software listing is packaged by Bitnami. The respective tradema
 ## TL;DR
 
 ```console
-docker run --name opensearch registry.drycc.cc/drycc-addons/opensearch:latest
+docker run --name opensearch registry.mxcdp.com/drycc-addons/opensearch:latest
 ```
 
 ### Docker Compose
@@ -39,13 +39,13 @@ Non-root container images add an extra layer of security and are generally recom
 The recommended way to get the Drycc OpenSearch Docker Image is to pull the prebuilt image from the [Drycc Registry](https://quay.io/repository/drycc-addons).
 
 ```console
-docker pull registry.drycc.cc/drycc-addons/opensearch:latest
+docker pull registry.mxcdp.com/drycc-addons/opensearch:latest
 ```
 
 To use a specific version, you can pull a versioned tag. You can view the [list of available versions](https://quay.io/repository/drycc-addons/opensearch?tab=tags) in the Container Image Registry.
 
 ```console
-docker pull registry.drycc.cc/drycc-addons/opensearch:[TAG]
+docker pull registry.mxcdp.com/drycc-addons/opensearch:[TAG]
 ```
 
 If you wish, you can also build the image yourself by cloning the repository, changing to the directory containing the Dockerfile and executing the `docker build` command. Remember to replace the `APP`, `VERSION` and `OPERATING-SYSTEM` path placeholders in the example command below with the correct values.
@@ -65,7 +65,7 @@ For persistence you should mount a directory at the `/drycc` path. If the mounte
 ```console
 docker run \
     -v /path/to/opensearch-data-persistence:/drycc/opensearch/data \
-    registry.drycc.cc/drycc-addons/opensearch:latest
+    registry.mxcdp.com/drycc-addons/opensearch:latest
 ```
 
 or by making a minor change to the [`docker-compose.yml`](https://github.com/drycc-addons/containers/blob/main/drycc-addons/opensearch/docker-compose.yml) file present in this repository:
@@ -114,7 +114,7 @@ Use the `--network app-tier` argument to the `docker run` command to attach the 
 ```console
 docker run -d --name opensearch-server \
     --network app-tier \
-    registry.drycc.cc/drycc-addons/opensearch:latest
+    registry.mxcdp.com/drycc-addons/opensearch:latest
 ```
 
 #### Step 3: Launch your application container
@@ -143,7 +143,7 @@ networks:
 
 services:
   opensearch:
-    image: 'registry.drycc.cc/drycc-addons/opensearch:latest'
+    image: 'registry.mxcdp.com/drycc-addons/opensearch:latest'
     networks:
       - app-tier
   myapp:
@@ -315,7 +315,7 @@ docker run --name opensearch-node1 \
   -e OPENSEARCH_CLUSTER_NAME=opensearch-cluster \
   -e OPENSEARCH_CLUSTER_HOSTS=opensearch-node1,opensearch-node2 \
   -e OPENSEARCH_NODE_NAME=elastic-node1 \
-  registry.drycc.cc/drycc-addons/opensearch:latest
+  registry.mxcdp.com/drycc-addons/opensearch:latest
 ```
 
 In the above command the container is added to a cluster named `opensearch-cluster` using the `OPENSEARCH_CLUSTER_NAME`. The `OPENSEARCH_CLUSTER_HOSTS` parameter set the name of the nodes that set the cluster so we will need to launch other container for the second node. Finally the `OPENSEARCH_NODE_NAME` parameter allows to indicate a known name for the node, otherwise opensearch will generate a random one.
@@ -329,7 +329,7 @@ docker run --name opensearch-node2 \
   -e OPENSEARCH_CLUSTER_NAME=opensearch-cluster \
   -e OPENSEARCH_CLUSTER_HOSTS=opensearch-node1,opensearch-node2 \
   -e OPENSEARCH_NODE_NAME=elastic-node2 \
-  registry.drycc.cc/drycc-addons/opensearch:latest
+  registry.mxcdp.com/drycc-addons/opensearch:latest
 ```
 
 In the above command a new opensearch node is being added to the opensearch cluster indicated by `OPENSEARCH_CLUSTER_NAME`.
@@ -342,14 +342,14 @@ With Docker Compose the cluster configuration can be setup using:
 version: '2'
 services:
   opensearch-node1:
-    image: registry.drycc.cc/drycc-addons/opensearch:latest
+    image: registry.mxcdp.com/drycc-addons/opensearch:latest
     environment:
       - OPENSEARCH_CLUSTER_NAME=opensearch-cluster
       - OPENSEARCH_CLUSTER_HOSTS=opensearch-node1,opensearch-node2
       - OPENSEARCH_NODE_NAME=elastic-node1
 
   opensearch-node2:
-    image: registry.drycc.cc/drycc-addons/opensearch:latest
+    image: registry.mxcdp.com/drycc-addons/opensearch:latest
     environment:
       - OPENSEARCH_CLUSTER_NAME=opensearch-cluster
       - OPENSEARCH_CLUSTER_HOSTS=opensearch-node1,opensearch-node2
@@ -365,7 +365,7 @@ docker run -d --name opensearch \
     -p 9201:9201 \
     -v /path/to/opensearch.yml:/opt/drycc/opensearch/config/opensearch.yml \
     -v /path/to/opensearch-data-persistence:/drycc/opensearch/data \
-    registry.drycc.cc/drycc-addons/opensearch:latest
+    registry.mxcdp.com/drycc-addons/opensearch:latest
 ```
 
 or by changing the [`docker-compose.yml`](https://github.com/drycc-addons/containers/blob/main/drycc-addons/opensearch/docker-compose.yml) file present in this repository:
@@ -392,7 +392,7 @@ You can add extra plugins by setting the `OPENSEARCH_PLUGINS` environment variab
 ```console
 docker run -d --name opensearch \
     -e OPENSEARCH_PLUGINS=analysis-icu \
-    registry.drycc.cc/drycc-addons/opensearch:latest
+    registry.mxcdp.com/drycc-addons/opensearch:latest
 ```
 
 The Drycc OpenSearch Docker image will also install plugin `.zip` files mounted at the `/drycc/opensearch/plugins` directory inside the container, making it possible to install them from disk without requiring Internet access.
@@ -406,7 +406,7 @@ To create your own image providing plugins execute the following command. Rememb
 ```console
 git clone https://github.com/drycc-addons/containers.
 cd containers/opensearch/VERSION
-docker build --build-arg OPENSEARCH_PLUGINS=<plugin1,plugin2,...> -t registry.drycc.cc/drycc-addons/opensearch:latest .
+docker build --build-arg OPENSEARCH_PLUGINS=<plugin1,plugin2,...> -t registry.mxcdp.com/drycc-addons/opensearch:latest .
 ```
 
 The command above will build the image providing this GitHub repository as build context, and will pass the list of plugins to install to the build logic.
@@ -445,11 +445,11 @@ Drycc provides up-to-date versions of OpenSearch, including security patches, so
 #### Step 1: Get the updated image
 
 ```console
-docker pull registry.drycc.cc/drycc-addons/opensearch:latest
+docker pull registry.mxcdp.com/drycc-addons/opensearch:latest
 ```
 
 or if you're using Docker Compose, update the value of the image property to
-`registry.drycc.cc/drycc-addons/opensearch:latest`.
+`registry.mxcdp.com/drycc-addons/opensearch:latest`.
 
 #### Step 2: Stop and backup the currently running container
 
@@ -490,7 +490,7 @@ docker-compose rm -v opensearch
 Re-create your container from the new image, restoring your backup if necessary.
 
 ```console
-docker run --name opensearch registry.drycc.cc/drycc-addons/opensearch:latest
+docker run --name opensearch registry.mxcdp.com/drycc-addons/opensearch:latest
 ```
 
 or using Docker Compose:

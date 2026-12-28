@@ -2,7 +2,7 @@ version: '2'
 
 services:
   zookeeper:
-    image: registry.drycc.cc/drycc-addons/zookeeper:3.8
+    image: registry.mxcdp.com/drycc-addons/zookeeper:3.8
     ports:
       - '2181:2181'
     volumes:
