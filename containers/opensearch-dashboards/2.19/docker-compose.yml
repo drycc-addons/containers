@@ -1,0 +1,19 @@
+version: "2"
+services:
+  opensearch:
+    image: registry.mxcdp.com/drycc-addons/opensearch:2.19
+    volumes:
+      - "opensearch_data:/drycc/opensearch"
+  opensearch-dashboards:
+    image: registry.mxcdp.com/drycc-addons/opensearch-dashboards:2.19
+    ports:
+      - "5601:5601"
+    volumes:
+      - "opensearch_dashboards_data:/drycc/opensearch-dashboards"
+    depends_on:
+      - opensearch
+volumes:
+  opensearch_data:
+    driver: local
+  opensearch_dashboards_data:
+    driver: local
